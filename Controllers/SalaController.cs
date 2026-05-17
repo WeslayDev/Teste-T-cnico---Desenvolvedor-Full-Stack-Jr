@@ -16,12 +16,10 @@ namespace ReservaDeSalaAPI.Controllers
             _context = context;
         }
 
-        // GET: api/Sala
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Sala>>> GetSalas()
             => await _context.Salas.ToListAsync();
 
-        // GET: api/Sala/5
         [HttpGet("{id}")]
         public async Task<ActionResult<Sala>> GetSala(int id)
         {
@@ -30,7 +28,6 @@ namespace ReservaDeSalaAPI.Controllers
             return sala;
         }
 
-        // POST: api/Sala
         [HttpPost]
         public async Task<ActionResult<Sala>> PostSala(Sala sala)
         {
@@ -39,7 +36,6 @@ namespace ReservaDeSalaAPI.Controllers
             return CreatedAtAction(nameof(GetSala), new { id = sala.Id }, sala);
         }
 
-        // PUT: api/Sala/5
         [HttpPut("{id}")]
         public async Task<IActionResult> PutSala(int id, Sala sala)
         {
@@ -51,7 +47,6 @@ namespace ReservaDeSalaAPI.Controllers
             return NoContent();
         }
 
-        // DELETE: api/Sala/5
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteSala(int id)
         {

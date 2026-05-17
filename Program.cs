@@ -14,6 +14,8 @@ namespace ReservaDeSalaAPI
 
             builder.Services.AddControllers();
             builder.Services.AddOpenApi();
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen();
 
             var app = builder.Build();
 
@@ -24,8 +26,10 @@ namespace ReservaDeSalaAPI
 
             app.UseHttpsRedirection();
 
-            app.UseAuthorization();
+            app.UseSwagger();
+            app.UseSwaggerUI();
 
+            app.UseAuthorization();
 
             app.MapControllers();
 
