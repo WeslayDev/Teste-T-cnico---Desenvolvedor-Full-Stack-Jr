@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Reserva de Salas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Reserva de Salas</h1>
+
+    <section>
+        <h2>Salas Cadastradas</h2>
+        <ul id="lista-salas"></ul>
+        <h3>Cadastrar Nova Sala</h3>
+        <form id="form-sala">
+            <input type="text" id="sala-nome" placeholder="Nome" required>
+            <input type="number" id="sala-capacidade" placeholder="Capacidade" required>
+            <input type="text" id="sala-descricao" placeholder="Descrição">
+            <button type="submit">Cadastrar Sala</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Reservas</h2>
+        <ul id="lista-reservas"></ul>
+        <h3>Nova Reserva</h3>
+        <form id="form-reserva">
+            <input type="text" id="reserva-nome" placeholder="Responsável" required>
+            <select id="reserva-sala" required></select>
+            <input type="date" id="reserva-data" required>
+            <input type="time" id="reserva-inicio" required>
+            <input type="time" id="reserva-fim" required>
+            <button type="submit">Reservar</button>
+        </form>
+    </section>
+
+    <div id="mensagem"></div>
+    <script src="script.js"></script>
+</body>
+</html>
